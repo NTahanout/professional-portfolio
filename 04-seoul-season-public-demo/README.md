@@ -6,7 +6,7 @@ A premium landing page concept for a Canadian online Korean gift box experience.
 
 ## Live Demo
 
-[View the Seoul Season Landing Page](https://ntahanout.github.io/seoul-season-public-demo/)
+[View the Seoul Season Landing Page](https://ntahanout.github.io/professional-portfolio/)
 
 ## Source Code
 
