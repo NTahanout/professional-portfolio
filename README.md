@@ -44,7 +44,7 @@ A practical portfolio exploring the integration of AI into e-commerce operations
 
 Explore the public landing page developed for the Seoul Season Korean Christmas gift box concept.
 
-[Visit the Seoul Season Demo](https://ntahanout.github.io/seoul-season-public-demo/)
+[Visit the Seoul Season Demo](https://ntahanout.github.io/professional-portfolio/)
 
 ## Professional Writing & Business Communication
 
